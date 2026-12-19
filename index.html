@@ -266,5 +266,81 @@ window.addEventListener('load',()=>{
   if(attempt&&attempt.then){attempt.then(()=>updateMusicUI(true)).catch(()=>updateMusicUI(false))}
 });
 </script>
+<style>
+/* Beautiful text-only rules design */
+#check-rules .section-head h2 {
+  color: #245b9e;
+  font-size: 28px;
+  font-weight: 900;
+}
 
+#check-rules .panel {
+  background: #f7fbff;
+  border: 1px solid #dcecff;
+  border-radius: 25px;
+  padding: 18px;
+  box-shadow: 5px 5px 16px #dce5ef,
+             -5px -5px 16px #ffffff;
+}
+
+#check-rules .rule {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 15px;
+  margin-bottom: 10px;
+  border: 1px solid #e4efff;
+  border-radius: 17px;
+  background: #eaf5ff;
+  transition: .2s;
+}
+
+#check-rules .rule:nth-child(even) {
+  background: #fff0f6;
+  border-color: #ffe0ed;
+}
+
+#check-rules .rule:last-child {
+  margin-bottom: 0;
+}
+
+#check-rules .num {
+  flex: 0 0 34px;
+  height: 34px;
+  border-radius: 12px;
+  background: #2464b5;
+  color: white;
+  font-size: 13px;
+  box-shadow: 2px 3px 7px #b8cce5;
+}
+
+#check-rules .rule b {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #303e55;
+  font-weight: 650;
+}
+
+#check-rules .page-back {
+  border-radius: 15px;
+  background: #2864ae;
+  padding: 12px 19px;
+}
+
+@media(max-width:600px) {
+  #check-rules .panel {
+    padding: 11px;
+  }
+
+  #check-rules .rule {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  #check-rules .rule b {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+}
+</style>
 </body></html>
